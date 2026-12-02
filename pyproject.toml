@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "terra-helper"
+version = "0.1.0"
+description = "Interactive Terraform configuration generator"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+vsphere = ["pyvmomi>=8.0.3,<10"]
+system-trust = ["truststore>=0.10,<1"]
+
+[project.scripts]
+terra-helper = "terra_helper.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["terra_helper*"]
+
+[tool.setuptools.package-data]
+terra_helper = ["web/*.html", "web/*.css", "web/*.js"]

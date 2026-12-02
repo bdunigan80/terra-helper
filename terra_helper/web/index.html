@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terra Helper</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="wizard.js" defer></script>
+</head>
+<body>
+  <header><div class="shell brand">Terra Helper <span>Terraform configuration</span></div></header>
+  <main class="shell">
+    <nav aria-label="Wizard progress">
+      <ol id="steps"><li>Platform</li><li>Configuration</li><li>Review</li></ol>
+    </nav>
+    <section class="panel" aria-labelledby="heading">
+      <h1 id="heading" tabindex="-1">Opening Terra Helper</h1>
+      <p id="description" role="status"></p>
+      <form id="wizard"></form>
+    </section>
+  </main>
+</body>
+</html>
